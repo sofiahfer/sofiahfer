@@ -26,7 +26,7 @@ Hi, I’m Sofia! I’m studying Computer Engineering, have a technical diploma i
 
 <!-- calendar -->
 
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/en-mobile-2026-dark.svg"><source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/en-mobile-2026-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/en-2026-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en-2026-light.svg"><img src="assets/en-2026-light.svg" alt="2026 · 1 contribution" width="100%"></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/en-mobile-2026-dark.svg"><source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/en-mobile-2026-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/en-2026-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en-2026-light.svg"><img src="assets/en-2026-light.svg" alt="2026 · 2 contributions" width="100%"></picture>
 
 <details><summary>2025 · 16 contributions</summary>
 
