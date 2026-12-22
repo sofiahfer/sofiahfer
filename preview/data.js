@@ -39,7 +39,7 @@ window.profileData = {
    "JavaScript": 1815
   }
  },
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "projects": [
   "paginacao",
   "PortfolioSofiaHFer2025",
