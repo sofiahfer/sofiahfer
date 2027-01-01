@@ -26,7 +26,13 @@ Oie, eu sou a Sofia! Sou estudante de Engenharia da Computação, técnica em De
 
 <!-- calendar -->
 
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/pt-mobile-2027-dark.svg"><source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/pt-mobile-2027-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pt-2027-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/pt-2027-light.svg"><img src="assets/pt-2027-light.svg" alt="2027 · 0 contribuições" width="100%"></picture>
+
+<details><summary>2026 · 2 contribuições</summary>
+
 <picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/pt-mobile-2026-dark.svg"><source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/pt-mobile-2026-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pt-2026-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/pt-2026-light.svg"><img src="assets/pt-2026-light.svg" alt="2026 · 2 contribuições" width="100%"></picture>
+
+</details>
 
 <details><summary>2025 · 16 contribuições</summary>
 
